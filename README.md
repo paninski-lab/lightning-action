@@ -178,8 +178,10 @@ If you use this framework in your research, please cite:
   author={Blau, Ari and Schaffer, Evan S and Mishra, Neeli and Miska, Nathaniel J and Laboratory, International Brain and Paninski, Liam and Whiteway, Matthew R},
   journal={Neurons, behavior, data analysis, and theory},
   volume={2024},
-  pages={10--51628},
+  pages={1--46},
   year={2024}
+  doi     = {10.51628/001c.127770},
+  url     = {https://doi.org/10.51628/001c.127770}
 }
 ```
 
